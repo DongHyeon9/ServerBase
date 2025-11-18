@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\Server\ServerEngine\Core\Allocator.cpp;C:\Users\user\Desktop\Server\Intermediate\ServerEngine\Debug\Allocator.obj
+C:\Users\user\Desktop\Server\ServerEngine\Core\EngineCore.cpp;C:\Users\user\Desktop\Server\Intermediate\ServerEngine\Debug\EngineCore.obj
+C:\Users\user\Desktop\Server\ServerEngine\Core\ThreadLocal.cpp;C:\Users\user\Desktop\Server\Intermediate\ServerEngine\Debug\ThreadLocal.obj
+C:\Users\user\Desktop\Server\ServerEngine\Engine\Kernel.cpp;C:\Users\user\Desktop\Server\Intermediate\ServerEngine\Debug\Kernel.obj
+C:\Users\user\Desktop\Server\ServerEngine\Engine\Memory\Memory.cpp;C:\Users\user\Desktop\Server\Intermediate\ServerEngine\Debug\Memory.obj
+C:\Users\user\Desktop\Server\ServerEngine\Engine\ServerBase.cpp;C:\Users\user\Desktop\Server\Intermediate\ServerEngine\Debug\ServerBase.obj
+C:\Users\user\Desktop\Server\ServerEngine\Engine\ServerEngine.cpp;C:\Users\user\Desktop\Server\Intermediate\ServerEngine\Debug\ServerEngine.obj
+C:\Users\user\Desktop\Server\ServerEngine\Manager\MemoryManager.cpp;C:\Users\user\Desktop\Server\Intermediate\ServerEngine\Debug\MemoryManager.obj
+C:\Users\user\Desktop\Server\ServerEngine\Manager\ThreadManager.cpp;C:\Users\user\Desktop\Server\Intermediate\ServerEngine\Debug\ThreadManager.obj
