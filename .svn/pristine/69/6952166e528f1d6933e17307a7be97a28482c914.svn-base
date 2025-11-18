@@ -1,0 +1,7 @@
+#pragma once
+#include "Enum.h"
+
+namespace SERVER_INIT
+{
+	constexpr uint8 THREAD_INIT_COUNT{ 4 };
+}

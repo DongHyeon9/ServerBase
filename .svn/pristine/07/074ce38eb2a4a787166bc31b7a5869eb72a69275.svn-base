@@ -1,0 +1,6 @@
+#include "MemoryManager.h"
+
+bool MemoryManager::Init()
+{
+    return true;
+}

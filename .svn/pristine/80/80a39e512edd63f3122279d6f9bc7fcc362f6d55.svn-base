@@ -1,0 +1,13 @@
+#pragma once
+#include "Core/PreProcess.h"
+#include "Core/Struct.h"
+
+namespace EngineUtils
+{
+	struct Test
+	{
+		static void HelloWorld();
+	};
+}
+
+#include "EngineUtil.inl"

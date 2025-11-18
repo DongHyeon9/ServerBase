@@ -1,0 +1,56 @@
+#include "ThreadManager.h"
+
+bool ThreadManager::Init()
+{
+	ExpandPool_Internal(SERVER_INIT::THREAD_INIT_COUNT);
+	bIsRunning = true;
+
+	return true;
+}
+
+void ThreadManager::Deinitialize()
+{
+	{
+		std::lock_guard lock(threadMtx);
+		stop = true;
+		bIsRunning = false;
+	}
+
+	condition.notify_all();
+
+	for (std::thread& worker : workers)
+		worker.join();
+}
+
+void ThreadManager::ExpandPool()
+{
+	ExpandPool_Internal(static_cast<size_t>(poolSize * 1.5f));
+}
+
+void ThreadManager::ExpandPool_Internal(size_t NewSize)
+{
+	for (size_t i = poolSize; i < NewSize; ++i)
+	{
+		workers.emplace_back(std::bind(&ThreadManager::ExcuteWorker, this));
+	}
+	poolSize = NewSize;
+}
+
+void ThreadManager::ExcuteWorker()
+{
+	while (true)
+	{
+		std::function<void()> task{};
+		{
+			std::unique_lock lock{ threadMtx };
+
+			condition.wait(lock, [this]() { return stop || !tasks.empty(); });
+			if (stop && tasks.empty()) return;
+			++usingCount;
+			task = std::move(tasks.front());
+			tasks.pop();
+		}
+		task();
+		--usingCount;
+	}
+}

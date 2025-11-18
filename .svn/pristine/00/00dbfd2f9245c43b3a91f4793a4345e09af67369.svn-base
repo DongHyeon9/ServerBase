@@ -1,0 +1,24 @@
+﻿#include "Core/ServerCore.h"
+#include "Manager/ThreadManager.h"
+
+void TestFunc()
+{
+	LOG("Test");
+}
+
+int main()
+{
+	ThreadManager::GetInstance()->Init();
+
+	for (int32 i = 0; i < 10; ++i)
+	{
+		ThreadManager::GetInstance()->Async(TestFunc);
+	}
+
+	for (int32 i = 0; i < 10; ++i)
+	{
+		ThreadManager::GetInstance()->Launch(TestFunc);
+	}
+
+	ThreadManager::GetInstance()->Deinitialize();
+}

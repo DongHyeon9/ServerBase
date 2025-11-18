@@ -1,0 +1,10 @@
+#pragma once
+#include "SingletonManager.h"
+
+class MemoryManager : public SingletonManager<MemoryManager>
+{
+
+public:
+	bool Init()override;
+};
+

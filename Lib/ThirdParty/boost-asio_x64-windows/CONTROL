@@ -1,0 +1,7 @@
+Package: boost-asio
+Version: 1.88.0
+Depends: boost-align, boost-assert, boost-cmake, boost-config, boost-context, boost-date-time, boost-headers, boost-system, boost-throw-exception
+Architecture: x64-windows
+Multi-Arch: same
+Abi: cf093af6709ead6c191d416ea52d5b1ba1a98952529f3c8cca2981cf0f73e02f
+Description: Boost asio module
