@@ -1,6 +1,0 @@
-﻿#include "Core/ServerCore.h"
-
-int main()
-{
-	EngineUtils::Test::HelloWorld();
-}

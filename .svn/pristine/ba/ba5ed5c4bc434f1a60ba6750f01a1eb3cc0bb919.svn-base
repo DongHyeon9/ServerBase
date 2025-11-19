@@ -1,7 +1,0 @@
-#pragma once
-#include "EngineUtil.h"
-
-inline void EngineUtils::Test::HelloWorld()
-{
-	std::cout << "Hello World!" << std::endl;
-}
